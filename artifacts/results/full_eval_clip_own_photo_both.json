@@ -1,0 +1,404 @@
+{
+  "model": "clip",
+  "provisional_note": "PROVISIONAL / INFLATED: many queries are documented crops of the same public source photo as the gallery match. Replace with real multi-view photos before claiming Top-3 \u2248 80%.",
+  "gallery_size": 241,
+  "n_queries": 13,
+  "n_hard": 1,
+  "n_easy": 12,
+  "overall": {
+    "gallery_size": 241,
+    "n_queries": 13,
+    "top_k": {
+      "1": {
+        "metric": "top_1_accuracy",
+        "value": 0.8461538461538461,
+        "hits": 11,
+        "n_queries": 13,
+        "k": 1,
+        "gallery_size": 241
+      },
+      "3": {
+        "metric": "top_3_accuracy",
+        "value": 0.9230769230769231,
+        "hits": 12,
+        "n_queries": 13,
+        "k": 3,
+        "gallery_size": 241
+      },
+      "5": {
+        "metric": "top_5_accuracy",
+        "value": 0.9230769230769231,
+        "hits": 12,
+        "n_queries": 13,
+        "k": 5,
+        "gallery_size": 241
+      },
+      "10": {
+        "metric": "top_10_accuracy",
+        "value": 0.9230769230769231,
+        "hits": 12,
+        "n_queries": 13,
+        "k": 10,
+        "gallery_size": 241
+      }
+    },
+    "mrr": {
+      "metric": "mrr",
+      "value": 0.8859649122807018,
+      "n_queries": 13,
+      "gallery_size": 241
+    }
+  },
+  "hard": {
+    "gallery_size": 241,
+    "n_queries": 1,
+    "top_k": {
+      "1": {
+        "metric": "top_1_accuracy",
+        "value": 1.0,
+        "hits": 1,
+        "n_queries": 1,
+        "k": 1,
+        "gallery_size": 241
+      },
+      "3": {
+        "metric": "top_3_accuracy",
+        "value": 1.0,
+        "hits": 1,
+        "n_queries": 1,
+        "k": 3,
+        "gallery_size": 241
+      },
+      "5": {
+        "metric": "top_5_accuracy",
+        "value": 1.0,
+        "hits": 1,
+        "n_queries": 1,
+        "k": 5,
+        "gallery_size": 241
+      },
+      "10": {
+        "metric": "top_10_accuracy",
+        "value": 1.0,
+        "hits": 1,
+        "n_queries": 1,
+        "k": 10,
+        "gallery_size": 241
+      }
+    },
+    "mrr": {
+      "metric": "mrr",
+      "value": 1.0,
+      "n_queries": 1,
+      "gallery_size": 241
+    }
+  },
+  "easy": {
+    "gallery_size": 241,
+    "n_queries": 12,
+    "top_k": {
+      "1": {
+        "metric": "top_1_accuracy",
+        "value": 0.8333333333333334,
+        "hits": 10,
+        "n_queries": 12,
+        "k": 1,
+        "gallery_size": 241
+      },
+      "3": {
+        "metric": "top_3_accuracy",
+        "value": 0.9166666666666666,
+        "hits": 11,
+        "n_queries": 12,
+        "k": 3,
+        "gallery_size": 241
+      },
+      "5": {
+        "metric": "top_5_accuracy",
+        "value": 0.9166666666666666,
+        "hits": 11,
+        "n_queries": 12,
+        "k": 5,
+        "gallery_size": 241
+      },
+      "10": {
+        "metric": "top_10_accuracy",
+        "value": 0.9166666666666666,
+        "hits": 11,
+        "n_queries": 12,
+        "k": 10,
+        "gallery_size": 241
+      }
+    },
+    "mrr": {
+      "metric": "mrr",
+      "value": 0.8764619883040936,
+      "n_queries": 12,
+      "gallery_size": 241
+    }
+  },
+  "vs_n_curve": [
+    {
+      "gallery_size": 50,
+      "n_queries": 13,
+      "top_k": {
+        "1": {
+          "metric": "top_1_accuracy",
+          "value": 0.8461538461538461,
+          "hits": 11,
+          "n_queries": 13,
+          "k": 1,
+          "gallery_size": 50
+        },
+        "3": {
+          "metric": "top_3_accuracy",
+          "value": 0.9230769230769231,
+          "hits": 12,
+          "n_queries": 13,
+          "k": 3,
+          "gallery_size": 50
+        },
+        "5": {
+          "metric": "top_5_accuracy",
+          "value": 0.9230769230769231,
+          "hits": 12,
+          "n_queries": 13,
+          "k": 5,
+          "gallery_size": 50
+        },
+        "10": {
+          "metric": "top_10_accuracy",
+          "value": 0.9230769230769231,
+          "hits": 12,
+          "n_queries": 13,
+          "k": 10,
+          "gallery_size": 50
+        }
+      },
+      "mrr": {
+        "metric": "mrr",
+        "value": 0.8846153846153846,
+        "n_queries": 13,
+        "gallery_size": 50
+      },
+      "requested_n": 50,
+      "effective_rank_list_len": 50
+    },
+    {
+      "gallery_size": 100,
+      "n_queries": 13,
+      "top_k": {
+        "1": {
+          "metric": "top_1_accuracy",
+          "value": 0.8461538461538461,
+          "hits": 11,
+          "n_queries": 13,
+          "k": 1,
+          "gallery_size": 100
+        },
+        "3": {
+          "metric": "top_3_accuracy",
+          "value": 0.9230769230769231,
+          "hits": 12,
+          "n_queries": 13,
+          "k": 3,
+          "gallery_size": 100
+        },
+        "5": {
+          "metric": "top_5_accuracy",
+          "value": 0.9230769230769231,
+          "hits": 12,
+          "n_queries": 13,
+          "k": 5,
+          "gallery_size": 100
+        },
+        "10": {
+          "metric": "top_10_accuracy",
+          "value": 0.9230769230769231,
+          "hits": 12,
+          "n_queries": 13,
+          "k": 10,
+          "gallery_size": 100
+        }
+      },
+      "mrr": {
+        "metric": "mrr",
+        "value": 0.8859649122807018,
+        "n_queries": 13,
+        "gallery_size": 100
+      },
+      "requested_n": 100,
+      "effective_rank_list_len": 100
+    },
+    {
+      "gallery_size": 150,
+      "n_queries": 13,
+      "top_k": {
+        "1": {
+          "metric": "top_1_accuracy",
+          "value": 0.8461538461538461,
+          "hits": 11,
+          "n_queries": 13,
+          "k": 1,
+          "gallery_size": 150
+        },
+        "3": {
+          "metric": "top_3_accuracy",
+          "value": 0.9230769230769231,
+          "hits": 12,
+          "n_queries": 13,
+          "k": 3,
+          "gallery_size": 150
+        },
+        "5": {
+          "metric": "top_5_accuracy",
+          "value": 0.9230769230769231,
+          "hits": 12,
+          "n_queries": 13,
+          "k": 5,
+          "gallery_size": 150
+        },
+        "10": {
+          "metric": "top_10_accuracy",
+          "value": 0.9230769230769231,
+          "hits": 12,
+          "n_queries": 13,
+          "k": 10,
+          "gallery_size": 150
+        }
+      },
+      "mrr": {
+        "metric": "mrr",
+        "value": 0.8859649122807018,
+        "n_queries": 13,
+        "gallery_size": 150
+      },
+      "requested_n": 150,
+      "effective_rank_list_len": 150
+    },
+    {
+      "gallery_size": 200,
+      "n_queries": 13,
+      "top_k": {
+        "1": {
+          "metric": "top_1_accuracy",
+          "value": 0.8461538461538461,
+          "hits": 11,
+          "n_queries": 13,
+          "k": 1,
+          "gallery_size": 200
+        },
+        "3": {
+          "metric": "top_3_accuracy",
+          "value": 0.9230769230769231,
+          "hits": 12,
+          "n_queries": 13,
+          "k": 3,
+          "gallery_size": 200
+        },
+        "5": {
+          "metric": "top_5_accuracy",
+          "value": 0.9230769230769231,
+          "hits": 12,
+          "n_queries": 13,
+          "k": 5,
+          "gallery_size": 200
+        },
+        "10": {
+          "metric": "top_10_accuracy",
+          "value": 0.9230769230769231,
+          "hits": 12,
+          "n_queries": 13,
+          "k": 10,
+          "gallery_size": 200
+        }
+      },
+      "mrr": {
+        "metric": "mrr",
+        "value": 0.8859649122807018,
+        "n_queries": 13,
+        "gallery_size": 200
+      },
+      "requested_n": 200,
+      "effective_rank_list_len": 200
+    }
+  ],
+  "metadata_ablation": {
+    "boost": {
+      "k": 3,
+      "top_k_before": 0.9230769230769231,
+      "top_k_after": 0.9230769230769231,
+      "delta": 0.0,
+      "n_queries": 13,
+      "note": "Provisional; metadata sparse on web batch (mostly category).",
+      "mode": "boost",
+      "fields_used": [
+        "category",
+        "location",
+        "date"
+      ],
+      "queries_with_category": 13,
+      "queries_with_location": 0
+    },
+    "filter": {
+      "k": 3,
+      "top_k_before": 0.9230769230769231,
+      "top_k_after": 1.0,
+      "delta": 0.07692307692307687,
+      "n_queries": 13,
+      "note": "Provisional; metadata sparse on web batch (mostly category).",
+      "mode": "filter",
+      "fields_used": [
+        "category",
+        "location",
+        "date"
+      ],
+      "queries_with_category": 13,
+      "queries_with_location": 0
+    }
+  },
+  "text_search": {
+    "gallery_size": 241,
+    "n_queries": 13,
+    "top_k": {
+      "1": {
+        "metric": "top_1_accuracy",
+        "value": 0.8461538461538461,
+        "hits": 11,
+        "n_queries": 13,
+        "k": 1,
+        "gallery_size": 241
+      },
+      "3": {
+        "metric": "top_3_accuracy",
+        "value": 0.9230769230769231,
+        "hits": 12,
+        "n_queries": 13,
+        "k": 3,
+        "gallery_size": 241
+      },
+      "5": {
+        "metric": "top_5_accuracy",
+        "value": 1.0,
+        "hits": 13,
+        "n_queries": 13,
+        "k": 5,
+        "gallery_size": 241
+      },
+      "10": {
+        "metric": "top_10_accuracy",
+        "value": 1.0,
+        "hits": 13,
+        "n_queries": 13,
+        "k": 10,
+        "gallery_size": 241
+      }
+    },
+    "mrr": {
+      "metric": "mrr",
+      "value": 0.8999999999999999,
+      "n_queries": 13,
+      "gallery_size": 241
+    }
+  }
+}

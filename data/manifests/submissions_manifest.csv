@@ -1,0 +1,3 @@
+item_id,image_path,split,role,hard_group,text,category,location,date,source,source_url,license,notes
+found_0001,data/gallery/submissions/found_0001.jpg,gallery,found,,Umbrella,Umbrella,,2026-12-08,user_submission,,,added in the demo
+found_0002,data/gallery/submissions/found_0002.jpg,gallery,found,,umbrella,umbrella,"library, first floor",2026-12-08,user_submission,,,added in the demo

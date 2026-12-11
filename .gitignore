@@ -1,0 +1,38 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Secrets / local env
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+
+# Large / regenerable model caches (keep small gallery embeddings + eval outputs)
+# Hugging Face / torch hub caches if ever downloaded into the repo tree
+.cache/
+**/torch_cache/
+
+# Exclude only if embeddings grow huge; current .npz files are small and useful for graders
+# artifacts/embeddings/

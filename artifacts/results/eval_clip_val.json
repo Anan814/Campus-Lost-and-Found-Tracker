@@ -1,0 +1,48 @@
+{
+  "model": "clip",
+  "split": "val",
+  "metrics": {
+    "gallery_size": 232,
+    "n_queries": 86,
+    "top_k": {
+      "1": {
+        "metric": "top_1_accuracy",
+        "value": 1.0,
+        "hits": 86,
+        "n_queries": 86,
+        "k": 1,
+        "gallery_size": 232
+      },
+      "3": {
+        "metric": "top_3_accuracy",
+        "value": 1.0,
+        "hits": 86,
+        "n_queries": 86,
+        "k": 3,
+        "gallery_size": 232
+      },
+      "5": {
+        "metric": "top_5_accuracy",
+        "value": 1.0,
+        "hits": 86,
+        "n_queries": 86,
+        "k": 5,
+        "gallery_size": 232
+      },
+      "10": {
+        "metric": "top_10_accuracy",
+        "value": 1.0,
+        "hits": 86,
+        "n_queries": 86,
+        "k": 10,
+        "gallery_size": 232
+      }
+    },
+    "mrr": {
+      "metric": "mrr",
+      "value": 1.0,
+      "n_queries": 86,
+      "gallery_size": 232
+    }
+  }
+}

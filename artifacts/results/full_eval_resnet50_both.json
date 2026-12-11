@@ -1,0 +1,360 @@
+{
+  "model": "resnet50",
+  "provisional_note": "PROVISIONAL / INFLATED: many queries are documented crops of the same public source photo as the gallery match. Replace with real multi-view photos before claiming Top-3 \u2248 80%.",
+  "gallery_size": 241,
+  "n_queries": 178,
+  "n_hard": 112,
+  "n_easy": 66,
+  "overall": {
+    "gallery_size": 241,
+    "n_queries": 178,
+    "top_k": {
+      "1": {
+        "metric": "top_1_accuracy",
+        "value": 0.9887640449438202,
+        "hits": 176,
+        "n_queries": 178,
+        "k": 1,
+        "gallery_size": 241
+      },
+      "3": {
+        "metric": "top_3_accuracy",
+        "value": 0.9943820224719101,
+        "hits": 177,
+        "n_queries": 178,
+        "k": 3,
+        "gallery_size": 241
+      },
+      "5": {
+        "metric": "top_5_accuracy",
+        "value": 0.9943820224719101,
+        "hits": 177,
+        "n_queries": 178,
+        "k": 5,
+        "gallery_size": 241
+      },
+      "10": {
+        "metric": "top_10_accuracy",
+        "value": 0.9943820224719101,
+        "hits": 177,
+        "n_queries": 178,
+        "k": 10,
+        "gallery_size": 241
+      }
+    },
+    "mrr": {
+      "metric": "mrr",
+      "value": 0.9917542587894165,
+      "n_queries": 178,
+      "gallery_size": 241
+    }
+  },
+  "hard": {
+    "gallery_size": 241,
+    "n_queries": 112,
+    "top_k": {
+      "1": {
+        "metric": "top_1_accuracy",
+        "value": 0.9910714285714286,
+        "hits": 111,
+        "n_queries": 112,
+        "k": 1,
+        "gallery_size": 241
+      },
+      "3": {
+        "metric": "top_3_accuracy",
+        "value": 1.0,
+        "hits": 112,
+        "n_queries": 112,
+        "k": 3,
+        "gallery_size": 241
+      },
+      "5": {
+        "metric": "top_5_accuracy",
+        "value": 1.0,
+        "hits": 112,
+        "n_queries": 112,
+        "k": 5,
+        "gallery_size": 241
+      },
+      "10": {
+        "metric": "top_10_accuracy",
+        "value": 1.0,
+        "hits": 112,
+        "n_queries": 112,
+        "k": 10,
+        "gallery_size": 241
+      }
+    },
+    "mrr": {
+      "metric": "mrr",
+      "value": 0.9955357142857143,
+      "n_queries": 112,
+      "gallery_size": 241
+    }
+  },
+  "easy": {
+    "gallery_size": 241,
+    "n_queries": 66,
+    "top_k": {
+      "1": {
+        "metric": "top_1_accuracy",
+        "value": 0.9848484848484849,
+        "hits": 65,
+        "n_queries": 66,
+        "k": 1,
+        "gallery_size": 241
+      },
+      "3": {
+        "metric": "top_3_accuracy",
+        "value": 0.9848484848484849,
+        "hits": 65,
+        "n_queries": 66,
+        "k": 3,
+        "gallery_size": 241
+      },
+      "5": {
+        "metric": "top_5_accuracy",
+        "value": 0.9848484848484849,
+        "hits": 65,
+        "n_queries": 66,
+        "k": 5,
+        "gallery_size": 241
+      },
+      "10": {
+        "metric": "top_10_accuracy",
+        "value": 0.9848484848484849,
+        "hits": 65,
+        "n_queries": 66,
+        "k": 10,
+        "gallery_size": 241
+      }
+    },
+    "mrr": {
+      "metric": "mrr",
+      "value": 0.9853372434017595,
+      "n_queries": 66,
+      "gallery_size": 241
+    }
+  },
+  "vs_n_curve": [
+    {
+      "gallery_size": 50,
+      "n_queries": 178,
+      "top_k": {
+        "1": {
+          "metric": "top_1_accuracy",
+          "value": 0.9887640449438202,
+          "hits": 176,
+          "n_queries": 178,
+          "k": 1,
+          "gallery_size": 50
+        },
+        "3": {
+          "metric": "top_3_accuracy",
+          "value": 0.9943820224719101,
+          "hits": 177,
+          "n_queries": 178,
+          "k": 3,
+          "gallery_size": 50
+        },
+        "5": {
+          "metric": "top_5_accuracy",
+          "value": 0.9943820224719101,
+          "hits": 177,
+          "n_queries": 178,
+          "k": 5,
+          "gallery_size": 50
+        },
+        "10": {
+          "metric": "top_10_accuracy",
+          "value": 0.9943820224719101,
+          "hits": 177,
+          "n_queries": 178,
+          "k": 10,
+          "gallery_size": 50
+        }
+      },
+      "mrr": {
+        "metric": "mrr",
+        "value": 0.9917542587894165,
+        "n_queries": 178,
+        "gallery_size": 50
+      },
+      "requested_n": 50,
+      "effective_rank_list_len": 50
+    },
+    {
+      "gallery_size": 100,
+      "n_queries": 178,
+      "top_k": {
+        "1": {
+          "metric": "top_1_accuracy",
+          "value": 0.9887640449438202,
+          "hits": 176,
+          "n_queries": 178,
+          "k": 1,
+          "gallery_size": 100
+        },
+        "3": {
+          "metric": "top_3_accuracy",
+          "value": 0.9943820224719101,
+          "hits": 177,
+          "n_queries": 178,
+          "k": 3,
+          "gallery_size": 100
+        },
+        "5": {
+          "metric": "top_5_accuracy",
+          "value": 0.9943820224719101,
+          "hits": 177,
+          "n_queries": 178,
+          "k": 5,
+          "gallery_size": 100
+        },
+        "10": {
+          "metric": "top_10_accuracy",
+          "value": 0.9943820224719101,
+          "hits": 177,
+          "n_queries": 178,
+          "k": 10,
+          "gallery_size": 100
+        }
+      },
+      "mrr": {
+        "metric": "mrr",
+        "value": 0.9917542587894165,
+        "n_queries": 178,
+        "gallery_size": 100
+      },
+      "requested_n": 100,
+      "effective_rank_list_len": 100
+    },
+    {
+      "gallery_size": 150,
+      "n_queries": 178,
+      "top_k": {
+        "1": {
+          "metric": "top_1_accuracy",
+          "value": 0.9887640449438202,
+          "hits": 176,
+          "n_queries": 178,
+          "k": 1,
+          "gallery_size": 150
+        },
+        "3": {
+          "metric": "top_3_accuracy",
+          "value": 0.9943820224719101,
+          "hits": 177,
+          "n_queries": 178,
+          "k": 3,
+          "gallery_size": 150
+        },
+        "5": {
+          "metric": "top_5_accuracy",
+          "value": 0.9943820224719101,
+          "hits": 177,
+          "n_queries": 178,
+          "k": 5,
+          "gallery_size": 150
+        },
+        "10": {
+          "metric": "top_10_accuracy",
+          "value": 0.9943820224719101,
+          "hits": 177,
+          "n_queries": 178,
+          "k": 10,
+          "gallery_size": 150
+        }
+      },
+      "mrr": {
+        "metric": "mrr",
+        "value": 0.9917542587894165,
+        "n_queries": 178,
+        "gallery_size": 150
+      },
+      "requested_n": 150,
+      "effective_rank_list_len": 150
+    },
+    {
+      "gallery_size": 200,
+      "n_queries": 178,
+      "top_k": {
+        "1": {
+          "metric": "top_1_accuracy",
+          "value": 0.9887640449438202,
+          "hits": 176,
+          "n_queries": 178,
+          "k": 1,
+          "gallery_size": 200
+        },
+        "3": {
+          "metric": "top_3_accuracy",
+          "value": 0.9943820224719101,
+          "hits": 177,
+          "n_queries": 178,
+          "k": 3,
+          "gallery_size": 200
+        },
+        "5": {
+          "metric": "top_5_accuracy",
+          "value": 0.9943820224719101,
+          "hits": 177,
+          "n_queries": 178,
+          "k": 5,
+          "gallery_size": 200
+        },
+        "10": {
+          "metric": "top_10_accuracy",
+          "value": 0.9943820224719101,
+          "hits": 177,
+          "n_queries": 178,
+          "k": 10,
+          "gallery_size": 200
+        }
+      },
+      "mrr": {
+        "metric": "mrr",
+        "value": 0.9917542587894165,
+        "n_queries": 178,
+        "gallery_size": 200
+      },
+      "requested_n": 200,
+      "effective_rank_list_len": 200
+    }
+  ],
+  "metadata_ablation": {
+    "boost": {
+      "k": 3,
+      "top_k_before": 0.9943820224719101,
+      "top_k_after": 0.9943820224719101,
+      "delta": 0.0,
+      "n_queries": 178,
+      "note": "Provisional; metadata sparse on web batch (mostly category).",
+      "mode": "boost",
+      "fields_used": [
+        "category",
+        "location",
+        "date"
+      ],
+      "queries_with_category": 178,
+      "queries_with_location": 0
+    },
+    "filter": {
+      "k": 3,
+      "top_k_before": 0.9943820224719101,
+      "top_k_after": 1.0,
+      "delta": 0.005617977528089901,
+      "n_queries": 178,
+      "note": "Provisional; metadata sparse on web batch (mostly category).",
+      "mode": "filter",
+      "fields_used": [
+        "category",
+        "location",
+        "date"
+      ],
+      "queries_with_category": 178,
+      "queries_with_location": 0
+    }
+  }
+}

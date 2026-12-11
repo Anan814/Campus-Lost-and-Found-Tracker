@@ -1,0 +1,2 @@
+model,slice,gallery_size,n_queries,top1,top3,top5,top10,mrr,provisional
+clip,text,241,13,0.8461538461538461,0.9230769230769231,1.0,1.0,0.8999999999999999,False

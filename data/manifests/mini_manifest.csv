@@ -1,0 +1,49 @@
+item_id,image_path,split,role,hard_group,text,category,location,date,source,notes
+bottle_red_01,data/gallery/bottle_red_01_g0.png,gallery,labeled,,synthetic bottle bottle_red_01,bottle,,,synthetic,placeholder for smoke test
+bottle_red_01,data/gallery/bottle_red_01_g1.png,gallery,labeled,,synthetic bottle bottle_red_01,bottle,,,synthetic,placeholder for smoke test
+bottle_red_01,data/queries/bottle_red_01_q.png,test,labeled,,found bottle,bottle,,,synthetic,query placeholder
+bottle_blue_01,data/gallery/bottle_blue_01_g0.png,gallery,labeled,,synthetic bottle bottle_blue_01,bottle,,,synthetic,placeholder for smoke test
+bottle_blue_01,data/gallery/bottle_blue_01_g1.png,gallery,labeled,,synthetic bottle bottle_blue_01,bottle,,,synthetic,placeholder for smoke test
+bottle_blue_01,data/queries/bottle_blue_01_q.png,test,labeled,,found bottle,bottle,,,synthetic,query placeholder
+mug_white_01,data/gallery/mug_white_01_g0.png,gallery,labeled,,synthetic mug mug_white_01,mug,,,synthetic,placeholder for smoke test
+mug_white_01,data/gallery/mug_white_01_g1.png,gallery,labeled,,synthetic mug mug_white_01,mug,,,synthetic,placeholder for smoke test
+mug_white_01,data/queries/mug_white_01_q.png,val,labeled,,found mug,mug,,,synthetic,query placeholder
+wallet_brown_01,data/gallery/wallet_brown_01_g0.png,gallery,labeled,,synthetic wallet wallet_brown_01,wallet,,,synthetic,placeholder for smoke test
+wallet_brown_01,data/gallery/wallet_brown_01_g1.png,gallery,labeled,,synthetic wallet wallet_brown_01,wallet,,,synthetic,placeholder for smoke test
+wallet_brown_01,data/queries/wallet_brown_01_q.png,test,labeled,,found wallet,wallet,,,synthetic,query placeholder
+bottle_black_01,data/gallery/bottle_black_01_g0.png,gallery,hard,black_bottle,synthetic bottle bottle_black_01,bottle,,,synthetic,placeholder for smoke test
+bottle_black_01,data/gallery/bottle_black_01_g1.png,gallery,hard,black_bottle,synthetic bottle bottle_black_01,bottle,,,synthetic,placeholder for smoke test
+bottle_black_01,data/queries/bottle_black_01_q.png,test,hard,black_bottle,found bottle,bottle,,,synthetic,query placeholder
+bottle_black_02,data/gallery/bottle_black_02_g0.png,gallery,hard,black_bottle,synthetic bottle bottle_black_02,bottle,,,synthetic,placeholder for smoke test
+bottle_black_02,data/gallery/bottle_black_02_g1.png,gallery,hard,black_bottle,synthetic bottle bottle_black_02,bottle,,,synthetic,placeholder for smoke test
+bottle_black_02,data/queries/bottle_black_02_q.png,val,hard,black_bottle,found bottle,bottle,,,synthetic,query placeholder
+bottle_black_03,data/gallery/bottle_black_03_g0.png,gallery,hard,black_bottle,synthetic bottle bottle_black_03,bottle,,,synthetic,placeholder for smoke test
+bottle_black_03,data/gallery/bottle_black_03_g1.png,gallery,hard,black_bottle,synthetic bottle bottle_black_03,bottle,,,synthetic,placeholder for smoke test
+bottle_black_03,data/queries/bottle_black_03_q.png,test,hard,black_bottle,found bottle,bottle,,,synthetic,query placeholder
+keys_01,data/gallery/keys_01_g0.png,gallery,hard,keys,synthetic keys keys_01,keys,,,synthetic,placeholder for smoke test
+keys_01,data/gallery/keys_01_g1.png,gallery,hard,keys,synthetic keys keys_01,keys,,,synthetic,placeholder for smoke test
+keys_01,data/queries/keys_01_q.png,test,hard,keys,found keys,keys,,,synthetic,query placeholder
+keys_02,data/gallery/keys_02_g0.png,gallery,hard,keys,synthetic keys keys_02,keys,,,synthetic,placeholder for smoke test
+keys_02,data/gallery/keys_02_g1.png,gallery,hard,keys,synthetic keys keys_02,keys,,,synthetic,placeholder for smoke test
+keys_02,data/queries/keys_02_q.png,test,hard,keys,found keys,keys,,,synthetic,query placeholder
+keys_03,data/gallery/keys_03_g0.png,gallery,hard,keys,synthetic keys keys_03,keys,,,synthetic,placeholder for smoke test
+keys_03,data/gallery/keys_03_g1.png,gallery,hard,keys,synthetic keys keys_03,keys,,,synthetic,placeholder for smoke test
+keys_03,data/queries/keys_03_q.png,val,hard,keys,found keys,keys,,,synthetic,query placeholder
+earbuds_01,data/gallery/earbuds_01_g0.png,gallery,hard,earbuds_case,synthetic earbuds earbuds_01,earbuds,,,synthetic,placeholder for smoke test
+earbuds_01,data/gallery/earbuds_01_g1.png,gallery,hard,earbuds_case,synthetic earbuds earbuds_01,earbuds,,,synthetic,placeholder for smoke test
+earbuds_01,data/queries/earbuds_01_q.png,val,hard,earbuds_case,found earbuds,earbuds,,,synthetic,query placeholder
+earbuds_02,data/gallery/earbuds_02_g0.png,gallery,hard,earbuds_case,synthetic earbuds earbuds_02,earbuds,,,synthetic,placeholder for smoke test
+earbuds_02,data/gallery/earbuds_02_g1.png,gallery,hard,earbuds_case,synthetic earbuds earbuds_02,earbuds,,,synthetic,placeholder for smoke test
+earbuds_02,data/queries/earbuds_02_q.png,test,hard,earbuds_case,found earbuds,earbuds,,,synthetic,query placeholder
+backpack_01,data/gallery/backpack_01_g0.png,gallery,hard,backpack,synthetic backpack backpack_01,backpack,,,synthetic,placeholder for smoke test
+backpack_01,data/gallery/backpack_01_g1.png,gallery,hard,backpack,synthetic backpack backpack_01,backpack,,,synthetic,placeholder for smoke test
+backpack_01,data/queries/backpack_01_q.png,test,hard,backpack,found backpack,backpack,,,synthetic,query placeholder
+backpack_02,data/gallery/backpack_02_g0.png,gallery,hard,backpack,synthetic backpack backpack_02,backpack,,,synthetic,placeholder for smoke test
+backpack_02,data/gallery/backpack_02_g1.png,gallery,hard,backpack,synthetic backpack backpack_02,backpack,,,synthetic,placeholder for smoke test
+backpack_02,data/queries/backpack_02_q.png,test,hard,backpack,found backpack,backpack,,,synthetic,query placeholder
+dist_umbrella_01,data/gallery/dist_umbrella_01_g0.png,gallery,distractor,,synthetic umbrella dist_umbrella_01,umbrella,,,synthetic,placeholder for smoke test
+dist_hat_01,data/gallery/dist_hat_01_g0.png,gallery,distractor,,synthetic hat dist_hat_01,hat,,,synthetic,placeholder for smoke test
+dist_phone_01,data/gallery/dist_phone_01_g0.png,gallery,distractor,,synthetic phone dist_phone_01,phone,,,synthetic,placeholder for smoke test
+dist_laptop_01,data/gallery/dist_laptop_01_g0.png,gallery,distractor,,synthetic laptop dist_laptop_01,laptop,,,synthetic,placeholder for smoke test
+dist_scarf_01,data/gallery/dist_scarf_01_g0.png,gallery,distractor,,synthetic scarf dist_scarf_01,scarf,,,synthetic,placeholder for smoke test
+dist_charger_01,data/gallery/dist_charger_01_g0.png,gallery,distractor,,synthetic charger dist_charger_01,charger,,,synthetic,placeholder for smoke test

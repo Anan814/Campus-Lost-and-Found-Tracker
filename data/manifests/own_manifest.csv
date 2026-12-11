@@ -1,0 +1,23 @@
+item_id,image_path,split,role,hard_group,text,category,location,date,source,source_url,license,notes
+own_backpack_01,data/gallery/own/own_backpack_01_g0.jpg,gallery,hard,backpack,black Adidas backpack,backpack,,2026-12-08,own_photo,,,front view
+own_backpack_01,data/queries/own/own_backpack_01_q1.jpg,val,hard,backpack,found black Adidas backpack,backpack,,2026-12-08,own_photo,,,back view
+own_calculator_01,data/gallery/own/own_calculator_01_g0.jpg,gallery,labeled,,Casio fx-991EX calculator,calculator,,2026-12-08,own_photo,,,front view
+own_calculator_01,data/queries/own/own_calculator_01_q1.jpg,val,labeled,,found Casio calculator,calculator,,2026-12-08,own_photo,,,back view
+own_calculator_01,data/queries/own/own_calculator_01_q2.jpg,test,labeled,,found Casio calculator,calculator,,2026-12-08,own_photo,,,front view from another angle
+own_glasses_01,data/gallery/own/own_glasses_01_g0.jpg,gallery,labeled,,metal eyeglasses,glasses,,2026-12-08,own_photo,,,front view
+own_glasses_01,data/queries/own/own_glasses_01_q1.jpg,val,labeled,,found eyeglasses,glasses,,2026-12-08,own_photo,,,side view
+own_headphones_black_01,data/gallery/own/own_headphones_black_01_g0.jpg,gallery,labeled,,black over-ear headphones,headphones,,2026-12-08,own_photo,,,front view
+own_headphones_black_01,data/queries/own/own_headphones_black_01_q1.jpg,val,labeled,,found black headphones,headphones,,2026-12-08,own_photo,,,side view
+own_headphones_black_01,data/queries/own/own_headphones_black_01_q2.jpg,test,labeled,,found black headphones,headphones,,2026-12-08,own_photo,,,top view
+own_headphones_beige_01,data/gallery/own/own_headphones_beige_01_g0.jpg,gallery,labeled,,beige over-ear headphones,headphones,,2026-12-08,own_photo,,,front view
+own_headphones_beige_01,data/queries/own/own_headphones_beige_01_q1.jpg,val,labeled,,found beige headphones,headphones,,2026-12-08,own_photo,,,side view
+own_tablet_01,data/gallery/own/own_tablet_01_g0.jpg,gallery,labeled,,green-case tablet,tablet,,2026-12-08,own_photo,,,closed front
+own_tablet_01,data/queries/own/own_tablet_01_q1.jpg,val,labeled,,found green-case tablet,tablet,,2026-12-08,own_photo,,,back view
+own_tablet_01,data/queries/own/own_tablet_01_q2.jpg,test,labeled,,found green-case tablet,tablet,,2026-12-08,own_photo,,,open with screen
+own_wallet_01,data/gallery/own/own_wallet_01_g0.jpg,gallery,labeled,,two-tone blue wallet,wallet,,2026-12-08,own_photo,,,logo side
+own_wallet_01,data/queries/own/own_wallet_01_q1.jpg,val,labeled,,found two-tone wallet,wallet,,2026-12-08,own_photo,,,dark side
+own_bottle_01,data/gallery/own/own_bottle_01_g0.jpg,gallery,labeled,,white Prime Student bottle,bottle,,2026-12-08,own_photo,,,front view; not a black bottle
+own_bottle_01,data/queries/own/own_bottle_01_q1.jpg,val,labeled,,found white bottle,bottle,,2026-12-08,own_photo,,,front view
+own_bottle_01,data/queries/own/own_bottle_01_q2.jpg,test,labeled,,found white bottle,bottle,,2026-12-08,own_photo,,,side view
+own_watch_01,data/gallery/own/own_watch_01_g0.jpg,gallery,labeled,,Citizen watch with brown strap,watch,,2026-12-08,own_photo,,,strap up
+own_watch_01,data/queries/own/own_watch_01_q1.jpg,val,labeled,,found Citizen watch,watch,,2026-12-08,own_photo,,,strap sideways with crown visible

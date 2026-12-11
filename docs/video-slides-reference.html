@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>REFERENCE ONLY — CS441 video slides (rebuild in Google template)</title>
+  <style>
+    :root {
+      --bg: #1a1f24;
+      --panel: #243038;
+      --ink: #f2f0ea;
+      --muted: #a8b0b8;
+      --warn: #e8b86d;
+      --accent: #6db3c8;
+      --bad: #e07a6a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      min-height: 100vh;
+    }
+    .banner {
+      background: #5c2b2b;
+      color: #ffe8e0;
+      padding: 0.55rem 1rem;
+      font-size: 0.9rem;
+      line-height: 1.35;
+      border-bottom: 2px solid var(--bad);
+    }
+    .banner strong { letter-spacing: 0.02em; }
+    .shell {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 1rem 1.25rem 2rem;
+    }
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.25rem;
+      align-items: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin: 0.75rem 0 1rem;
+    }
+    .nav {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    button {
+      background: var(--panel);
+      color: var(--ink);
+      border: 1px solid #3d4a54;
+      border-radius: 6px;
+      padding: 0.45rem 0.85rem;
+      cursor: pointer;
+      font-size: 0.95rem;
+    }
+    button:hover { border-color: var(--accent); }
+    .slide {
+      display: none;
+      background: linear-gradient(160deg, #2a353d 0%, #1e262c 100%);
+      border: 1px solid #3d4a54;
+      border-radius: 12px;
+      padding: 1.5rem 1.75rem 1.25rem;
+      min-height: 420px;
+    }
+    .slide.active { display: block; }
+    .timing {
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 0.35rem;
+    }
+    h1 {
+      margin: 0 0 1rem;
+      font-size: 1.75rem;
+      font-weight: 650;
+      line-height: 1.2;
+    }
+    ul {
+      margin: 0;
+      padding-left: 1.2rem;
+      font-size: 1.15rem;
+      line-height: 1.45;
+    }
+    li { margin: 0.4rem 0; }
+    .shot, .note {
+      margin-top: 1.1rem;
+      padding: 0.75rem 0.9rem;
+      border-radius: 8px;
+      font-size: 0.92rem;
+      line-height: 1.4;
+    }
+    .shot {
+      background: #1b2830;
+      border-left: 3px solid var(--accent);
+      color: #c5d4dc;
+    }
+    .note {
+      background: #2a261c;
+      border-left: 3px solid var(--warn);
+      color: #e8dfc8;
+    }
+    .warn-num { color: var(--bad); font-weight: 650; }
+    .ok-num { color: #8fd4a4; font-weight: 650; }
+    code {
+      font-family: ui-monospace, Consolas, monospace;
+      font-size: 0.86em;
+      background: #12181c;
+      padding: 0.1em 0.35em;
+      border-radius: 4px;
+    }
+    .footer {
+      margin-top: 1rem;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="banner">
+    <strong>REFERENCE ONLY — NOT for Gradescope submission.</strong>
+    Course forbids AI-generated slides/video. Rebuild by hand in the official Google template, then record yourself.
+    Matching script: <code>docs/video-script.md</code>.
+  </div>
+  <div class="shell">
+    <div class="meta">
+      <div class="nav">
+        <button type="button" id="prev" aria-label="Previous slide">← Prev</button>
+        <button type="button" id="next" aria-label="Next slide">Next →</button>
+      </div>
+      <span id="counter">1 / 12</span>
+      <span>Keys: ← → · Space · Home/End</span>
+      <span>Honest: Top-3 <span class="ok-num">0.923</span> @ N=241 (own photos) · Crop ~0.994 = <span class="warn-num">inflated</span></span>
+    </div>
+
+    <!-- SLIDE 1 -->
+    <section class="slide active" data-i="0">
+      <div class="timing">0:00–0:15</div>
+      <h1>Campus Lost-and-Found Tracker</h1>
+      <ul>
+        <li>Anan Rahman (<code>arahm21</code>)</li>
+        <li>CS 441 Applied Machine Learning · Fall 2026</li>
+        <li>Found photo → ranked lost-item matches (embeddings)</li>
+      </ul>
+      <div class="shot"><strong>Screenshot:</strong> None (or one of your own item photos).</div>
+      <div class="note"><strong>Speaker:</strong> Script § Title — name + one-sentence project.</div>
+    </section>
+
+    <!-- SLIDE 2 -->
+    <section class="slide" data-i="1">
+      <div class="timing">0:15–1:10 · Motivation (~1 min)</div>
+      <h1>Motivation</h1>
+      <ul>
+        <li>Lost-and-found scattered across chats / social posts</li>
+        <li>App: photograph found item → short ranked list of likely owners</li>
+        <li>Users: campus students (lose or find something)</li>
+        <li>False positives cheap; missing the true owner is the real failure</li>
+        <li>Why ML: same object, different phone / angle / lighting / background</li>
+      </ul>
+      <div class="shot"><strong>Screenshot:</strong> Optional 2–3 of <em>your</em> multi-view photos (<code>data/gallery/own/</code>, <code>data/queries/own/</code>).</div>
+      <div class="note"><strong>Speaker:</strong> Script § Motivation.</div>
+    </section>
+
+    <!-- SLIDE 3 -->
+    <section class="slide" data-i="2">
+      <div class="timing">1:10–1:40</div>
+      <h1>Machine learning task</h1>
+      <ul>
+        <li><strong>In:</strong> found-item photo (± text, category / place / date)</li>
+        <li><strong>Out:</strong> ranked gallery + cosine similarity scores</li>
+        <li>Success: true match in Top-3 ≈ 80% at stated gallery size <strong>N</strong></li>
+        <li>Metrics: Top-k, MRR — always report <strong>N</strong></li>
+      </ul>
+      <div class="shot"><strong>Screenshot:</strong> Simple hand-drawn diagram: Query → Encoder → Ranked list.</div>
+      <div class="note"><strong>Speaker:</strong> Script § ML task (I/O + success bar).</div>
+    </section>
+
+    <!-- SLIDE 4 -->
+    <section class="slide" data-i="3">
+      <div class="timing">1:40–2:05</div>
+      <h1>Example: input → top-3</h1>
+      <ul>
+        <li>Query: real second-view phone photo (not a crop)</li>
+        <li>Search with ResNet-50 or CLIP</li>
+        <li>Show ranks 1–3 + scores</li>
+        <li>Prefer success: backpack back, glasses side, or white bottle</li>
+      </ul>
+      <div class="shot"><strong>Screenshot:</strong> Gradio result (<code>python scripts/demo_app.py</code>) or <code>notebooks/demo.ipynb</code>.</div>
+      <div class="note"><strong>Speaker:</strong> Script § input/output example — point at true match.</div>
+    </section>
+
+    <!-- SLIDE 5 -->
+    <section class="slide" data-i="4">
+      <div class="timing">2:05–2:50</div>
+      <h1>Data (self-designed — not Kaggle)</h1>
+      <ul>
+        <li>Gallery <strong>N = 241</strong> (Wikimedia curated + <strong>9</strong> own items)</li>
+        <li>Roles: labeled, hard look-alikes, distractors</li>
+        <li>Own set: 13 found queries (different views)</li>
+        <li><span class="warn-num">Limitation:</span> many web queries are center crops → artificially easy</li>
+        <li>Honest eval = own multi-view phone photos (still &lt; ~50×2–4 views)</li>
+      </ul>
+      <div class="shot"><strong>Screenshot:</strong> Small counts table you type (N, own items, hard groups).</div>
+      <div class="note"><strong>Speaker:</strong> Script § Data — stress crop limitation.</div>
+    </section>
+
+    <!-- SLIDE 6 -->
+    <section class="slide" data-i="5">
+      <div class="timing">2:50–3:40</div>
+      <h1>Baseline vs proposed</h1>
+      <ul>
+        <li><strong>Baseline:</strong> ResNet-50 (ImageNet) + cosine NN</li>
+        <li><strong>Proposed:</strong> CLIP ViT-B/32 vision (image-only first)</li>
+        <li>Frozen pretrained encoders; L2-normalize before cosine</li>
+        <li>Metadata place/date = optional post-retrieve ablation</li>
+      </ul>
+      <div class="shot"><strong>Screenshot:</strong> Two-column comparison you type.</div>
+      <div class="note"><strong>Speaker:</strong> Script § Baseline vs proposed.</div>
+    </section>
+
+    <!-- SLIDE 7 -->
+    <section class="slide" data-i="6">
+      <div class="timing">3:40–4:25 · Results to report</div>
+      <h1>Results — own phone photos</h1>
+      <ul>
+        <li>Gallery <strong>N = 241</strong> · <strong>13</strong> own queries</li>
+        <li>ResNet-50: Top-1 <span class="ok-num">0.923</span>, Top-3 <span class="ok-num">0.923</span>, MRR ≈ 0.926</li>
+        <li>CLIP ViT-B/32: Top-1 <span class="ok-num">0.846</span>, Top-3 <span class="ok-num">0.923</span>, MRR ≈ 0.886</li>
+        <li>Both: <strong>12 / 13</strong> in Top-3 on this <em>small</em> set (9 objects)</li>
+      </ul>
+      <div class="shot"><strong>Screenshot:</strong> <code>artifacts/results/plots/overall_bars_own_photo_both.png</code> and/or <code>top3_vs_n_own_photo_both.png</code> · CSV: <code>full_eval_summary_own_photo_both.csv</code></div>
+      <div class="note"><strong>Speaker:</strong> Script § Results — say N and Top-3 0.923 aloud.</div>
+    </section>
+
+    <!-- SLIDE 8 -->
+    <section class="slide" data-i="7">
+      <div class="timing">4:25–4:45</div>
+      <h1>Caveat — crop metrics are inflated</h1>
+      <ul>
+        <li>Combined/web crop Top-3 ≈ <span class="warn-num">0.994</span></li>
+        <li><span class="warn-num">Provisional / inflated</span> — near-duplicate crop queries</li>
+        <li>Do <strong>not</strong> claim the problem is solved from this number</li>
+        <li>Use only as a pipeline check</li>
+      </ul>
+      <div class="shot"><strong>Screenshot:</strong> Optional <code>overall_bars_both.png</code> with your own label: <strong>INFLATED — crops</strong>.</div>
+      <div class="note"><strong>Speaker:</strong> Script § Provisional callout — one clear disclaimer.</div>
+    </section>
+
+    <!-- SLIDE 9 -->
+    <section class="slide" data-i="8">
+      <div class="timing">4:45–5:05</div>
+      <h1>Failure: calculator back vs front</h1>
+      <ul>
+        <li>Back query: ResNet ≈ rank 31, CLIP ≈ rank 57</li>
+        <li>Front view of same item: rank 1 for both</li>
+        <li>Big appearance change / distractors still break retrieval</li>
+        <li>Optional category+date filter can help; place fields sparse</li>
+      </ul>
+      <div class="shot"><strong>Screenshot:</strong> Calculator back query + hits from Gradio, or back vs front from <code>data/.../own/</code>.</div>
+      <div class="note"><strong>Speaker:</strong> Script § Failure case — keep short.</div>
+    </section>
+
+    <!-- SLIDE 10 -->
+    <section class="slide" data-i="9">
+      <div class="timing">5:05–5:25</div>
+      <h1>Conclusions</h1>
+      <ul>
+        <li>PoC works for genuine second-view campus photos</li>
+        <li>At Top-3, ResNet ≈ CLIP on this small own set — don’t crown CLIP yet</li>
+        <li>Always report gallery size <strong>N</strong></li>
+        <li>Next: more real multi-view photos; fewer crop shortcuts; richer metadata</li>
+        <li>Demo: Gradio photo (± text) search</li>
+      </ul>
+      <div class="shot"><strong>Screenshot:</strong> None.</div>
+      <div class="note"><strong>Speaker:</strong> Script § Conclusion.</div>
+    </section>
+
+    <!-- SLIDE 11 -->
+    <section class="slide" data-i="10">
+      <div class="timing">5:10–5:55 · then switch to Gradio screen</div>
+      <h1>Live demo (Gradio)</h1>
+      <ul>
+        <li><code>python scripts/demo_app.py</code> → <code>http://127.0.0.1:7860</code></li>
+        <li>Text: <code>white water bottle</code></li>
+        <li>Photo: own found sample + ResNet or CLIP</li>
+        <li>Optional Narrow by place/date</li>
+        <li>“I found an item” ≠ frozen course eval set</li>
+      </ul>
+      <div class="shot"><strong>Screenshot:</strong> None on slide — flip to browser after this card (≤ 1 min).</div>
+      <div class="note"><strong>Speaker:</strong> Script § Optional demo — stop before 6:00.</div>
+    </section>
+
+    <!-- SLIDE 12 -->
+    <section class="slide" data-i="11">
+      <div class="timing">5:55–6:00</div>
+      <h1>Thanks</h1>
+      <ul>
+        <li>Anan Rahman · CS 441</li>
+        <li>Code + data links in the written report</li>
+        <li><span class="warn-num">Gradescope slides:</span> rebuild in the official Google template — not this HTML</li>
+      </ul>
+      <div class="shot"><strong>Screenshot:</strong> Leave room for your future code URL after you publish.</div>
+      <div class="note"><strong>Speaker:</strong> Script § Close.</div>
+    </section>
+
+    <p class="footer">
+      REFERENCE ONLY · Pair with <code>docs/video-script.md</code> · Official template:
+      <a href="https://docs.google.com/presentation/d/1cy_dxJFKcs51mai0wgnU9meGDtrwhdhP/edit?usp=sharing" style="color:var(--accent)">Google Slides</a>
+    </p>
+  </div>
+  <script>
+    (function () {
+      const slides = Array.from(document.querySelectorAll(".slide"));
+      const counter = document.getElementById("counter");
+      let i = 0;
+      function show(n) {
+        i = Math.max(0, Math.min(slides.length - 1, n));
+        slides.forEach((s, idx) => s.classList.toggle("active", idx === i));
+        counter.textContent = (i + 1) + " / " + slides.length;
+      }
+      document.getElementById("prev").onclick = () => show(i - 1);
+      document.getElementById("next").onclick = () => show(i + 1);
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "ArrowRight" || e.key === " " || e.key === "PageDown") {
+          e.preventDefault();
+          show(i + 1);
+        } else if (e.key === "ArrowLeft" || e.key === "PageUp") {
+          e.preventDefault();
+          show(i - 1);
+        } else if (e.key === "Home") {
+          show(0);
+        } else if (e.key === "End") {
+          show(slides.length - 1);
+        }
+      });
+      show(0);
+    })();
+  </script>
+</body>
+</html>
