@@ -151,14 +151,42 @@ def _metrics_row(
 
 
 def _plot_vs_n(curves: Dict[str, List[Dict[str, Any]]], out_path: Path, title: str) -> None:
+    """Plot Top-3 vs N for each model.
+
+    Uses distinct linestyles/markers so identical series (common when Top-3 is
+    invariant under prefix truncation for N>=3) remain visible instead of one
+    solid line covering the other.
+    """
+    styles = [
+        {"color": "#1f77b4", "linestyle": "-", "marker": "o", "linewidth": 2.0},
+        {"color": "#ff7f0e", "linestyle": "--", "marker": "s", "linewidth": 2.0},
+        {"color": "#2ca02c", "linestyle": "-.", "marker": "^", "linewidth": 2.0},
+        {"color": "#d62728", "linestyle": ":", "marker": "D", "linewidth": 2.0},
+    ]
     plt.figure(figsize=(7.2, 4.4))
-    for model, curve in curves.items():
+    series_ys: List[List[float]] = []
+    for i, (model, curve) in enumerate(curves.items()):
         xs = [row["gallery_size"] for row in curve]
         ys = [
-            (row["top_k"].get(3) or row["top_k"].get("3") or {}).get("value", 0.0)
+            float((row["top_k"].get(3) or row["top_k"].get("3") or {}).get("value", 0.0))
             for row in curve
         ]
-        plt.plot(xs, ys, marker="o", label=model)
+        series_ys.append(ys)
+        style = styles[i % len(styles)]
+        plt.plot(xs, ys, label=model, markersize=7, **style)
+    # Caption when all plotted series are numerically identical (expected under
+    # prefix-truncation Top-3 vs N for N >= 3).
+    if len(series_ys) >= 2 and all(ys == series_ys[0] for ys in series_ys[1:]):
+        y0 = series_ys[0][0] if series_ys[0] else 0.0
+        plt.annotate(
+            f"curves overlap: both Top-3={y0:.3f} at every sampled N",
+            xy=(0.98, 0.08),
+            xycoords="axes fraction",
+            ha="right",
+            va="bottom",
+            fontsize=8,
+            color="#444444",
+        )
     plt.xlabel("Gallery size N")
     plt.ylabel("Top-3 accuracy")
     plt.title(title)
